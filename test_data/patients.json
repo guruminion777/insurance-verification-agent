@@ -1,0 +1,52 @@
+[
+  {
+    "patient_id": "P-1001",
+    "name": "SYNTHETIC: Jane Doe",
+    "dob": "1952-04-12",
+    "insurance": {
+      "payer": "Medicare",
+      "plan": "Original Medicare Part B",
+      "member_id": "1AB2-CD3-EF45"
+    }
+  },
+  {
+    "patient_id": "P-1002",
+    "name": "SYNTHETIC: John Roe",
+    "dob": "1967-09-30",
+    "insurance": {
+      "payer": "Aetna",
+      "plan": "Aetna Better Health",
+      "member_id": "W999887766"
+    }
+  },
+  {
+    "patient_id": "P-1003",
+    "name": "SYNTHETIC: Alice Testpatient",
+    "dob": "1948-01-05",
+    "insurance": {
+      "payer": "Medicare",
+      "plan": "Medicare Advantage - United",
+      "member_id": "H7777-888-01"
+    }
+  },
+  {
+    "patient_id": "P-1004",
+    "name": "SYNTHETIC: Bob Sample",
+    "dob": "1971-11-22",
+    "insurance": {
+      "payer": "WellCare",
+      "plan": "WellCare Dual",
+      "member_id": "WC-4455-66"
+    }
+  },
+  {
+    "patient_id": "P-1005",
+    "name": "SYNTHETIC: Carol Dummyperson",
+    "dob": "1955-07-14",
+    "insurance": {
+      "payer": "Medicaid",
+      "plan": "Medicaid TX",
+      "member_id": "MTX-012345"
+    }
+  }
+]

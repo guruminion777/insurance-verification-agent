@@ -1,0 +1,14 @@
+{
+  "pecos": {
+    "1234567890": {"enrolled": true, "specialty": "Internal Medicine", "dme_eligible": true},
+    "9876543210": {"enrolled": true, "specialty": "Physical Medicine", "dme_eligible": false},
+    "0000000000": {"enrolled": false, "specialty": null, "dme_eligible": false}
+  },
+  "eligibility": {
+    "P-1001": {"active": true, "deductible_met": false, "deductible_remaining": 240.00, "coinsurance_pct": 20},
+    "P-1002": {"active": true, "deductible_met": true, "deductible_remaining": 0.00, "coinsurance_pct": 20},
+    "P-1003": {"active": true, "deductible_met": true, "deductible_remaining": 0.00, "coinsurance_pct": 0, "prior_auth_required_flag": true},
+    "P-1004": {"active": true, "deductible_met": false, "deductible_remaining": 500.00, "coinsurance_pct": 30},
+    "P-1005": {"active": false, "deductible_met": null, "deductible_remaining": null, "coinsurance_pct": null, "termination_date": "2026-01-31"}
+  }
+}

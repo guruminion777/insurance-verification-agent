@@ -1,0 +1,3 @@
+# Placeholder Python dependencies for backend service.
+fastapi
+uvicorn[standard]
